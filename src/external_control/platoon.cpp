@@ -183,7 +183,7 @@ double Platoon::compute_linear_speed_command_(
 
   // Compute the correct speed to apply on the follower by taking account the curvature
   double projected_leader_linear_speed =
-    leader_linear_speed * (1 + curvature * follower_lateral_deviation);
+    leader_linear_speed * (1 + 0*curvature * follower_lateral_deviation)/(1-curvature*leader_lateral_deviation);
 
   current_linear_speed_command_ = keep_interdistance_->computeFollowerSpeed(
     desired_inter_distance_,
