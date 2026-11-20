@@ -1,7 +1,20 @@
 repositories:
     romea_core/romea_common:
         type: git
-        url: git@gitlab-ssh.irstea.fr:romea_core/romea_common.git
+        url: git@forge.inrae.fr:romea_core/romea_common.git
+    romea_core/romea_control:
+        type: git
+        url: git@forge.inrae.fr:romea_core/romea_control.git
+    romea_core/romea_mobile_base:
+        type: git
+        url: git@forge.inrae.fr:romea_core/romea_mobile_base.git
     romea_core/romea_path:
         type: git
-        url: git@gitlab-ssh.irstea.fr:romea_core/romea_path.git
+        url: git@forge.inrae.fr:romea_core/romea_path.git
+    romea_core/romea_path_following:
+        type: git
+        url: git@forge.inrae.fr:romea_core/romea_path_following.git
+    third_party/field2cover:
+        type: git
+        url: https://github.com/Romea-Third-Party/Fields2Cover.git
+        version: romea
